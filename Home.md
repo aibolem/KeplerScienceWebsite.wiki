@@ -55,6 +55,8 @@ Yes! I am NOT schame my roots, or my bÆRgŒnm because it ÆR (^R ÄR) a middle 
 
 🗾 ЯR ⛯ маЯк ⬜🍀 Д'ЯRლი.ბ.  Leuchtturm_Åнი_ДЗЭ Lighth²ou$€ჼ₽Å 
 
+# 🗼🔦
+
 <img width="47" height="56" alt="image" src="https://github.com/user-attachments/assets/fb2f995a-fa14-40e2-9cd7-8ae2b470eac5" />
 
 
