@@ -27,6 +27,19 @@ That grey zones are TeleSCOPE view zones scanned by Kepler2 Telescope
 
 ## Hix (Nix)
 
+# 🚵 CKEPL'ER Vocal Layout or layer 
+
+... Royale ... what do you think, what is РÅЯЛЬ ✨ RÅy bAhჼ ... 'შორენა', 'მოზარდი', bAhი, ქმედების კოეფიციენტი:
+
+Q'medeბი© кÅеффициент ... როგორც კარგიოფიციანტი თქვენთვის არის შექმნილი ... ვინ ექმნა? კანეშნა ОтЦЫ вОсноватЭЛи (основатеЛи ДругИЕ)? 
+
+<img width="4077" height="5240" alt="image" src="https://github.com/user-attachments/assets/955cb296-de22-438c-a16d-9222483c67f8" />
+
+მეჯოგე იკაკო გამოვდივარ? 🌆 ბეSTAdER (🏟 стадо მხოლობითში თუ ტრილობიტში?), მაშ სად არის ის ვისი კაპოტიც მალიარივით ხელით უნდა შევამოწმო ... როგორც მეენვეს კაპოტი, თუ იცით მეენვეს კაპოტს უნიკალური ფორმა აქვს და კარგი მალიარი ხელით გრძნობს მის ამობურცულობას, ანუ დანარტყმელი ხომ არ არის, ან განასწორები , თუ ეგრეა, რამდენი შპაკლი აცხია და სხვა კრიტერიუმები, რომელსაც მხოლოდ კარგი მალიარის ხელი ხვდება, აღიქვამს, ვინაიდან ახსოვს ... 
+
+ხოდა ვისაც მე უნდა გადავუსვა ხელი, იცის სადაც, ის ჩემი გიტჰაბია, რეპოსიტორშა, რომელიც სავარაუდოდ გამაიდეს ლაჯებში, თავიანთი ჟარგონის გამო, ეგონად რომ ძალადობრივი აქტებით რაიმეს გამოვლენ? 
+
+
 # YES, Musicians maybe already understood ... if NØт Musicians 🎼 then hot MOCiKÆЯR ... So, where Physic & Chimie Synthess each other? Yes, baryonical harmony or hamonic familys ... At first seconds off Universe borning was created baryon's. but in that "Abreviations Rally" at Telegraphs, there shortened everything, dubble & tripple, loosing it's mind, to send words faster.  I will turn to Physic Chemie 🎶 🎵 d'wÅRdginAL Pycckuü or ₽_RussiAN. 
 $_₽RussiAN or de_Prussical are bit different, but bouth are 📝 mEmbÆR mEmbÆR or mEMbÆR тEMbÆR, served by тEMbÆ$ тEMbÆ©°
 
@@ -40,9 +53,8 @@ höchbÆRg hÅgel в₽uнститутНИИი enad ძialects სიტყვ�
 
 Yes! I am NOT schame my roots, or my bÆRgŒnm because it ÆR (^R ÄR) a middle d'bridge of your gen ... My MÅdER (Mother or Möthœr Träffa lüftet) learn me немецкий еме©kий? hемецкий hеме©кий. ett huss (hub från huß), house eller hoisen där från ingår folket till  MOdRAVÅRdCENTRAL & går utt från BARNAVÅRdCENTRAL. Dett säger jag genetysk ARTZ, inte allgemeigene ARTZ, sönst frauenARTZ ... vad är 🥣 früehre ☍ oPpAвещанние? 🎒 РАННЕЕ ОРПÅВЕЩЕНИЕ
 
-🗾 ЯR ⛯ маЯк ⬜🍀 Д'ЯRლი.ბ.
+🗾 ЯR ⛯ маЯк ⬜🍀 Д'ЯRლი.ბ.  Leuchtturm_Åнი_ДЗЭ Lighth²ou$€ჼ₽Å 
 
 <img width="47" height="56" alt="image" src="https://github.com/user-attachments/assets/fb2f995a-fa14-40e2-9cd7-8ae2b470eac5" />
 
 
-<img width="4077" height="5240" alt="image" src="https://github.com/user-attachments/assets/955cb296-de22-438c-a16d-9222483c67f8" />
